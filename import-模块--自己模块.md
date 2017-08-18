@@ -4,3 +4,6 @@ from time import *
 
 
 print(time.localtime())
+
+
+同一目录
