@@ -6,3 +6,9 @@ for content in a_tuple:
 
 for index in range(len(b_list)):
     print(index)
+
+
+a.append（0）
+a.insert（1，0）
+a.remove(2)         --->第一次出现的这个值
+a.sort(reverse=Ture)
